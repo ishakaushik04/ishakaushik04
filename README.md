@@ -2,7 +2,7 @@
 
 I graduated with a B.S. and M.S. in neuroscience. Half North, half South Indian, though I grew up largely in Noida. The plan after all things mainstream is to disappear into a village, study and map consciousness at night, and teach kids everything I know by day🍁
 
-* Currently researching and building hypergrowth models for the longevity market. 
+* Currently researching and building hyperdiscoverability protocols for the deep health market. 
 * Trained in Indian classical music with a Sangeet Prabhakar from Prayagraj, UP.   
 * Speak Hindi, English, Malayalam, French, and currently on track for Mandarin. 
 * My alternative career would be theatrical education (I might have invented the name but basically yes). In process of writing, directing and producing my own first short film. 
