@@ -5,7 +5,6 @@ I graduated with a B.S. and M.S. in neuroscience. Half North, half South Indian,
 * Currently researching and building hyperdiscoverability protocols for the deep health market. 
 * Trained in Indian classical music with a Sangeet Prabhakar from Prayagraj, UP.   
 * Speak Hindi, English, Malayalam, French, and currently on track for Mandarin. 
-* My alternative career would be theatrical education (I might have invented the name but basically yes). In process of writing, directing and producing my own first short film. 
 * Fun fact: 8+ hours dismantling ethics, zero system drain. I’d do it again and the philosophy dpt at TC, Columbia can vouch for my absolute love for Kant’s Sublime. 
 
 I am best reached via [email](ishakaushik12a@gmail.com). 
