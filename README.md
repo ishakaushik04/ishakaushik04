@@ -1,6 +1,6 @@
 # Hi, I'm Isha👋
 
-I graduated with a B.S. and M.S. in neuroscience. Half North, half South Indian, though I grew up largely in Noida. The plan after all things mainstream is to disappear into a village, study and map consciousness at night, and teach kids everything I know by day🍁
+I hold a BS/MS in neuroscience. Half North, half South Indian, though I grew up largely in Noida. The plan after all things mainstream is to disappear into a village, study and map consciousness at night, and teach kids everything I know by day🍁
 
 * Currently researching and building hyperdiscoverability protocols for the deep health market. 
 * Trained in Indian classical music with a Sangeet Prabhakar from Prayagraj, UP.   
